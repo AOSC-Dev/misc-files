@@ -1,6 +1,6 @@
 PRIVATE ENTERPRISE NUMBERS
 
-(last updated 2026-12-01)
+(last updated 2026-12-03)
 
 SMI Network Management Private Enterprise Codes:
 
@@ -102899,8 +102899,8 @@ Decimal
       ldap-admin&ikoffice.de
 25721
   Linwave Technology
-    Dave Bell
-      dave.bell&linwave.co.uk
+    Marcus Jones
+      marcus.jones&linwave.alaris.tech
 25722
   Integrated Financial Arrangements plc
     Mr Alex Crow
@@ -104427,8 +104427,8 @@ Decimal
       beckert&advance.net
 26103
   WOBCOM GmbH
-    Sven Holz
-      sven.holz&wobcom.de
+    Paul Klassen
+      Paul.Klassen&wobcom.de
 26104
   bellwin information Co.,LTD
     juiwenliang
@@ -271641,6 +271641,142 @@ Decimal
   Antillion Ltd
     Alistair Bradbrook
       abradbrook&antillion.com
+67907
+  Orthomerica Products, Inc.
+    Cloud Operations
+      cloudops&orthomerica.com
+67908
+  Banque Centrale de la Republique de Guinee
+    Service Reseau et Securite, DSI
+      bcrg.ars&bcrg-guinee.org
+67909
+  Spring systems s.r.o.
+    Zdeněk Toula
+      zdenek.toula&springsystems.cz
+67910
+  PTTS
+    Neil Proctor
+      contact&pttsllc.com
+67911
+  IDevSec
+    Kashish Kanojia
+      kashish&idevsec.com
+67912
+  Tobias Blomberg
+    Tobias Blomberg
+      iana&cyberspejs.net
+67913
+  Industria Activa
+    Sebastián Bertón
+      sebastian&industriaactiva.com.py
+67914
+  Illium AC Inc.
+    Daniel Daogaru
+      dd&ILLIUM.AI
+67915
+  Uwin Infosys Co., Ltd.
+    Sunguk Bae
+      imbsu&uwin.co.kr
+67916
+  Shenzhen RexCool Intelligent Technology Co., Ltd.
+    Song Zhi Peng
+      21374646&qq.com
+67917
+  kuncom
+    Johnny Wang
+      HJ.wang&kuncomputing.com
+67918
+  Yunke Internet (Zaozhuang) Technology Co., Ltd.
+    Yunchao Ma
+      myunco&126.com
+67919
+  Enterprise Open
+    João Ribeiro
+      info&enterpriseopen.com
+67920
+  Global-Sec GmbH
+    Gerald Luef
+      office&global-sec.de
+67921
+  pei tel Communications
+    André Martin
+      it&peitel.com
+67922
+  Briclinks Africa Plc
+    Mohammed  Buhari
+      mohammed.buhari&btel.com.ng
+67923
+  Karl Segerström AB
+    Stefhan Stjärnås
+      stefhan&somlos.se
+67924
+  WITRON Group
+    Andreas Gradl
+      agradl&witron.de
+67925
+  Airplus İklimlendirme Teknolojileri Sanayi ve Ticaret Ltd. Şti.
+    Ufuk Özyurt
+      ufuk.ozyurt&airplus.com.tr
+67926
+  Unleash Networks Private Limited
+    VIVEK RAJAGOPALAN
+      vivek&unleashnetworks.com
+67927
+  Leuchtturm-Software GmbH
+    Andreas Huth
+      info&leuchtturmsoftware.de
+67928
+  Eniris
+    Bart Verheecke
+      info&eniris.com
+67929
+  ifm efector gmbh
+    Javier Massanell
+      javier.massanell&ifm.com
+67930
+  Ohme Operations Limited
+    David Watson
+      iaadmin&ohme-ev.com
+67931
+  Fyorin
+    Brian Vella
+      brian&fyorin.com
+67932
+  Tigercat Industries
+    Dann Overvelde
+      dovervelde&macdonaldsteel.com
+67933
+  I.S.E. Ingegneria dei Sistemi Elettronici s.r.l.
+    Riccardo Palomba
+      riccardo.palomba&ise-srl.com
+67934
+  PONA Teknoloji Bilisim San. Tic. Ltd. Sti.
+    Yusuf Ozbilgin
+      iana&pona.com.tr
+67935
+  Obsidian Global, LLC.
+    Shawn Rene
+      srene&obsidiang.com
+67936
+  XplicitTrust GmbH
+    Daniel Stutz
+      info&xplicittrust.com
+67937
+  PT Kodingin Digital Nusantara
+    Amir Zuhdi Wibowo
+      cakadi190&gmail.com
+67938
+  Hark Labs, Inc.
+    Kenneth Yang
+      kenneth.yang&hark.com
+67939
+  Crelis Labs Pte. Ltd.
+    Ketan Mangal
+      support&crelis.ai
+67940
+  Epiqueera Private Limited
+    Epiqueera Engineering
+      contact&epiqueera.com
 
 
 End of Document
